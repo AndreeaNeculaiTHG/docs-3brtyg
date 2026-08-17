@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://news-175vtl.saturadar88.shop/sitemap.xml
